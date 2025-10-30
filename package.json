@@ -1,7 +1,7 @@
 {
-  "name": "clima",
-  "version": "0.1.0",
-  "description": "Clima – a polished Next.js weather dashboard with modern data visualizations",
+  "name": "clima9",
+  "version": "1.0.0",
+  "description": "Clima9 – a polished Next.js weather dashboard with modern data visualizations",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000",

@@ -3,8 +3,8 @@ import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
 
 export const metadata: Metadata = {
-  title: 'Clima • Modern Weather Dashboard',
-  description: 'Clima is a polished weather experience with real-time insights and rich visualizations.',
+  title: 'Clima9 • Modern Weather Dashboard',
+  description: 'Clima9 is a polished weather experience with real-time insights and rich visualizations.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

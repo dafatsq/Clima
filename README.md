@@ -1,6 +1,6 @@
-# Clima (Next.js + Tailwind)
+# Clima9 (Next.js + Tailwind)
 
-Clima is a modern weather dashboard with real-time insights, lush visuals, and Open‑Meteo data (no API key required).
+Clima9 is a modern weather dashboard with real-time insights, lush visuals, and Open‑Meteo data (no API key required).
 
 ## Features
 - City search with Open‑Meteo geocoding
