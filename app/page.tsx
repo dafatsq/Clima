@@ -96,7 +96,9 @@ export default function Page() {
   const header = (
     <header className="card glass gradient-primary relative overflow-hidden p-6 md:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
       <div className="relative z-10">
-  <h1 className="text-3xl md:text-4xl font-semibold text-slate-950 dark:text-slate-50">Clima</h1>
+  <h1 className="text-3xl md:text-4xl font-semibold text-slate-950 dark:text-slate-50">
+    Clima<span className="text-[#38bdf8]">9</span>
+  </h1>
         <p className="text-xs uppercase tracking-[0.3em] text-slate-900 dark:text-slate-300">Forecast</p>
       </div>
       <button aria-label="Toggle theme" className="btn-primary self-start sm:self-auto relative z-10" onClick={toggle}>
